@@ -59,6 +59,7 @@ Chứng chỉ ký APK (SHA-256): `77:D3:62:7B:…:92:D4`. Các bản cập nhậ
 
 | Phiên bản | Nội dung chính |
 |---|---|
+| **1.0.8** | Cập nhật thư viện lõi: InnerTubeX 0.14 (phát nhạc YouTube ổn định hơn), Kotlin 2.5, Compose 1.13, Media3 1.12 RC |
 | **1.0.4** | Tablet: nút menu không còn bị thanh phát nhạc che; thêm nút tắt thanh phát nhạc; thanh nằm sát cạnh dưới |
 | **1.0.3** | Logo màu; thanh phát nhạc tablet khi xoay ngang không bị cắt; kiểu mini player áp dụng trên tablet; điện thoại xoay ngang trở lại như 1.0.1; lời bài hát ưu tiên đúng bài |
 | **1.0.2** | Giao diện tablet dọc và ngang; Device Connect điều khiển máy tính |
