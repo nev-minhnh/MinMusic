@@ -270,7 +270,7 @@ kotlin {
     android {
         namespace = "com.metrolist.shared"
         compileSdk {
-            version = release(37) { minorApiLevel = 1 }
+            version = release(37) { minorApiLevel = 2 }
         }
         minSdk = 24
         androidResources.enable = true
@@ -378,7 +378,7 @@ kotlin {
         getByName("androidHostTest") {
             dependsOn(jvmSharedTest)
             dependencies {
-                implementation("org.robolectric:robolectric:4.18")
+                implementation(libs.robolectric)
             }
         }
         getByName("androidDeviceTest") {

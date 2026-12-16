@@ -16,7 +16,7 @@ val opusAbis = listOf("arm64-v8a", "armeabi-v7a")
 android {
     namespace = "com.metrolist.opus"
     compileSdk {
-        version = release(37) { minorApiLevel = 1 }
+        version = release(37) { minorApiLevel = 2 }
     }
 
     defaultConfig {
@@ -158,5 +158,5 @@ dependencies {
     // AndroidX annotations reference MigrationStatus in their class-file metadata.
     compileOnly(libs.kotlin.annotations.jvm)
     testImplementation(libs.junit4)
-    testImplementation("org.robolectric:robolectric:4.18")
+    testImplementation(libs.robolectric)
 }
