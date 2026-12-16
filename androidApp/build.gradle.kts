@@ -138,7 +138,7 @@ abstract class VerifyComposeResourcesTask : DefaultTask() {
     }
 }
 
-// navigation3-ui 1.3.0-alpha04 drops z-indices of settled scenes that AnimatedContent can still build
+// navigation3-ui 1.3.0-alpha06 drops z-indices of settled scenes that AnimatedContent can still build
 // transitions for, so NavDisplay's zIndices[key] throws NoSuchElementException. A missing z-index reads as 0.
 abstract class NavDisplayZIndexFallback : AsmClassVisitorFactory<InstrumentationParameters.None> {
     override fun createClassVisitor(
@@ -216,7 +216,7 @@ val bundledLanguageTags =
 android {
     namespace = "com.metrolist.android"
     compileSdk {
-        version = release(37) { minorApiLevel = 1 }
+        version = release(37) { minorApiLevel = 2 }
     }
     ndkVersion = libs.versions.androidNdk.get()
 
@@ -268,7 +268,6 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             ndk.debugSymbolLevel = "FULL"
-            optimization.keepRules { ignoreFrom("com.materialkolor:material-kolor-android:5.0.1") }
             manifestPlaceholders["appLabel"] = "MinMusic"
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
